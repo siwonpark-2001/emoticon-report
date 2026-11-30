@@ -1,97 +1,4 @@
 {
-  "2026-W40": [
-    {
-      "rank": 1,
-      "title": "잡종 만돌이 2",
-      "artist": "개복치",
-      "thumbnail": "https://item.kakaocdn.net/do/7868aad4fc379b5d526a2c6d3237cd9f617ea012db208c18f6e83b1a90a7baa7",
-      "slug": "mutt-dog-mandol-2",
-      "url": "https://e.kakao.com/t/mutt-dog-mandol-2",
-      "badges": [
-        "NEW"
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "싸모님! 그래, 이 맛이야!",
-      "artist": "ⓒhansigan",
-      "thumbnail": "https://item.kakaocdn.net/do/9865d1acdc95901aaa08e45101cafd7f617ea012db208c18f6e83b1a90a7baa7",
-      "slug": "madam-thats-the-taste",
-      "url": "https://e.kakao.com/t/madam-thats-the-taste",
-      "badges": [
-        "NEW"
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "회사다니는 나나",
-      "artist": "킨무",
-      "thumbnail": "https://item.kakaocdn.net/do/fcf3dca34c223029a434612f87c5c8ee617ea012db208c18f6e83b1a90a7baa7",
-      "slug": "office-cat-nana",
-      "url": "https://e.kakao.com/t/office-cat-nana",
-      "badges": [
-        "NEW"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "삐뚤빼뚤 엉망 놀자곰 4",
-      "artist": "메밀",
-      "thumbnail": "https://item.kakaocdn.net/do/44d118a457a130948a0563d83c19c795617ea012db208c18f6e83b1a90a7baa7",
-      "slug": "crooked-nolzagom-4",
-      "url": "https://e.kakao.com/t/crooked-nolzagom-4",
-      "badges": [
-        "NEW"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "뚝딱뚝딱 이빨공뇽 5",
-      "artist": "쥐냥",
-      "thumbnail": "https://item.kakaocdn.net/do/0a67f4bc33f0aecc5be49e4f91145074617ea012db208c18f6e83b1a90a7baa7",
-      "slug": "cute-toothy-dinosaur-5",
-      "url": "https://e.kakao.com/t/cute-toothy-dinosaur-5",
-      "badges": [
-        "NEW"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "입체가 된 ‘똥’강아지",
-      "artist": "곰깡",
-      "thumbnail": "https://item.kakaocdn.net/do/7b3a571473182c12e14a67aa0b37103e617ea012db208c18f6e83b1a90a7baa7",
-      "slug": "3d-pooppy",
-      "url": "https://e.kakao.com/t/3d-pooppy",
-      "badges": []
-    },
-    {
-      "rank": 7,
-      "title": "만찢남 야구에 진심",
-      "artist": "Gihoon",
-      "thumbnail": "https://item.kakaocdn.net/do/71bd08dfeb7bb99da381fdea5af93c41617ea012db208c18f6e83b1a90a7baa7",
-      "slug": "man-who-popped-out-a-cartoon-ver24",
-      "url": "https://e.kakao.com/t/man-who-popped-out-a-cartoon-ver24",
-      "badges": []
-    },
-    {
-      "rank": 8,
-      "title": "온천 알바생 꽁쥐",
-      "artist": "KMJ",
-      "thumbnail": "https://item.kakaocdn.net/do/61686c78c2f8a369cca89447fc287cd6617ea012db208c18f6e83b1a90a7baa7",
-      "slug": "ggongji-a-part-timer-at-a-hot-spring",
-      "url": "https://e.kakao.com/t/ggongji-a-part-timer-at-a-hot-spring",
-      "badges": []
-    },
-    {
-      "rank": 9,
-      "title": "안 평화로운 육아일기",
-      "artist": "대학일기",
-      "thumbnail": "https://item.kakaocdn.net/do/26dab2205131b58e1157009c7d1c9202617ea012db208c18f6e83b1a90a7baa7",
-      "slug": "not-so-peaceful-parenting",
-      "url": "https://e.kakao.com/t/not-so-peaceful-parenting",
-      "badges": []
-    }
-  ],
   "2026-W41": [
     {
       "rank": 1,
@@ -786,6 +693,119 @@
       "thumbnail": "https://item.kakaocdn.net/do/e84580bbe223f3baddbe311244f9fab6617ea012db208c18f6e83b1a90a7baa7",
       "slug": "cute-toothy-dinosaur-6",
       "url": "https://e.kakao.com/t/cute-toothy-dinosaur-6",
+      "badges": []
+    }
+  ],
+  "2026-W48": [
+    {
+      "rank": 1,
+      "title": "찌글찌글 아기피키",
+      "artist": "피키",
+      "thumbnail": "https://item.kakaocdn.net/do/db1997d03df7759c7d9540e2dd8cbd7a617ea012db208c18f6e83b1a90a7baa7",
+      "slug": "crinkly-baby-piki",
+      "url": "https://e.kakao.com/t/crinkly-baby-piki",
+      "badges": [
+        "NEW"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "직장인 수달 확대",
+      "artist": "아지",
+      "thumbnail": "https://item.kakaocdn.net/do/68377eecb0b23351477b0c17c6902da7617ea012db208c18f6e83b1a90a7baa7",
+      "slug": "close-up-of-office-otter",
+      "url": "https://e.kakao.com/t/close-up-of-office-otter",
+      "badges": [
+        "NEW"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "꼬물이 똥강아지 커플 3!(누릉이ver)",
+      "artist": "자홍",
+      "thumbnail": "https://item.kakaocdn.net/do/4335506a5d22d1bde8b95a9305cd24fa617ea012db208c18f6e83b1a90a7baa7",
+      "slug": "little-pup-couple-3nooroongi-ver",
+      "url": "https://e.kakao.com/t/little-pup-couple-3nooroongi-ver",
+      "badges": [
+        "NEW"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "꼬물이 똥강아지 커플 3!(아릉이ver)",
+      "artist": "자홍",
+      "thumbnail": "https://item.kakaocdn.net/do/5c34d4553fb635484c4635bafa89fcba617ea012db208c18f6e83b1a90a7baa7",
+      "slug": "little-pup-couple-3aroongi-ver",
+      "url": "https://e.kakao.com/t/little-pup-couple-3aroongi-ver",
+      "badges": [
+        "NEW"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "옹졸입 병아리 4",
+      "artist": "위얼드캣덕",
+      "thumbnail": "https://item.kakaocdn.net/do/d2a10a59317f62a1f4abefae8e8fa83e617ea012db208c18f6e83b1a90a7baa7",
+      "slug": "a-tiny-beaked-chick-4",
+      "url": "https://e.kakao.com/t/a-tiny-beaked-chick-4",
+      "badges": [
+        "NEW"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "얄미운 리액션 루비",
+      "artist": "S_hosol",
+      "thumbnail": "https://item.kakaocdn.net/do/3086d72238e97f401702a9dbd70bcb6b617ea012db208c18f6e83b1a90a7baa7",
+      "slug": "sassy-ruby-reactions",
+      "url": "https://e.kakao.com/t/sassy-ruby-reactions",
+      "badges": [
+        "NEW"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "돌고래는 지능이 높다 6",
+      "artist": "카린",
+      "thumbnail": "https://item.kakaocdn.net/do/84bcdb693af8d7798e8c68ef75fa77ba617ea012db208c18f6e83b1a90a7baa7",
+      "slug": "dolphins-are-intelligent-6",
+      "url": "https://e.kakao.com/t/dolphins-are-intelligent-6",
+      "badges": []
+    },
+    {
+      "rank": 8,
+      "title": "다자이와 안경척 친구들",
+      "artist": "다자이 유상무",
+      "thumbnail": "https://item.kakaocdn.net/do/5a8df3c7ec52439b729febf949199991617ea012db208c18f6e83b1a90a7baa7",
+      "slug": "dajai-the-glasses-pushing-friends",
+      "url": "https://e.kakao.com/t/dajai-the-glasses-pushing-friends",
+      "badges": []
+    },
+    {
+      "rank": 9,
+      "title": "허풍물범 4",
+      "artist": "무니",
+      "thumbnail": "https://item.kakaocdn.net/do/80b9117fed5bdabc4a561f5676355dc2617ea012db208c18f6e83b1a90a7baa7",
+      "slug": "big-talk-seal-4",
+      "url": "https://e.kakao.com/t/big-talk-seal-4",
+      "badges": []
+    },
+    {
+      "rank": 10,
+      "title": "우리는 운맹의 커플 2 (맹순이ver)",
+      "artist": "포시러브",
+      "thumbnail": "https://item.kakaocdn.net/do/a321d4b0fa02bc3ffe5aadbb3a239a4b617ea012db208c18f6e83b1a90a7baa7",
+      "slug": "were-a-lucky-couple-2-mengsoon",
+      "url": "https://e.kakao.com/t/were-a-lucky-couple-2-mengsoon",
+      "badges": []
+    },
+    {
+      "rank": 11,
+      "title": "우리는 운맹의 커플 2 (맹돌이ver)",
+      "artist": "포시러브",
+      "thumbnail": "https://item.kakaocdn.net/do/56cff21cc6f1328bd3c6149bcf812a1e617ea012db208c18f6e83b1a90a7baa7",
+      "slug": "were-a-lucky-couple-2-mengdol",
+      "url": "https://e.kakao.com/t/were-a-lucky-couple-2-mengdol",
       "badges": []
     }
   ]
