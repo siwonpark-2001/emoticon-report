@@ -1,128 +1,4 @@
 {
-  "2026-W41": [
-    {
-      "rank": 1,
-      "title": "햄스터 확대 8",
-      "artist": "아지",
-      "thumbnail": "https://item.kakaocdn.net/do/bf86ab4ba5988e49c9a8f2af2ed269a8617ea012db208c18f6e83b1a90a7baa7",
-      "slug": "close-up-of-hamster-8",
-      "url": "https://e.kakao.com/t/close-up-of-hamster-8",
-      "badges": [
-        "NEW"
-      ]
-    },
-    {
-      "rank": 2,
-      "title": "베이비 쪼롱이 2",
-      "artist": "수짱",
-      "thumbnail": "https://item.kakaocdn.net/do/edee3efb1730b1d271ea8af5b47a76c2617ea012db208c18f6e83b1a90a7baa7",
-      "slug": "baby-zzorong-2",
-      "url": "https://e.kakao.com/t/baby-zzorong-2",
-      "badges": [
-        "NEW"
-      ]
-    },
-    {
-      "rank": 3,
-      "title": "베이비 햄랑이 2",
-      "artist": "수짱",
-      "thumbnail": "https://item.kakaocdn.net/do/a6b0016c9635eee118ebede02cb89f4e617ea012db208c18f6e83b1a90a7baa7",
-      "slug": "baby-hamrang-2",
-      "url": "https://e.kakao.com/t/baby-hamrang-2",
-      "badges": [
-        "NEW"
-      ]
-    },
-    {
-      "rank": 4,
-      "title": "사랑스런 일상 인사톡 4",
-      "artist": "무릎이 임선경",
-      "thumbnail": "https://item.kakaocdn.net/do/7fef19af4731c40882ee08381523c3c1617ea012db208c18f6e83b1a90a7baa7",
-      "slug": "lovely-daily-greeting-talk-4",
-      "url": "https://e.kakao.com/t/lovely-daily-greeting-talk-4",
-      "badges": [
-        "NEW"
-      ]
-    },
-    {
-      "rank": 5,
-      "title": "작아요 고먕이 7",
-      "artist": "꼼지",
-      "thumbnail": "https://item.kakaocdn.net/do/9ea9238a92c2f864ac834141b432dc9f617ea012db208c18f6e83b1a90a7baa7",
-      "slug": "gomyaangi-is-small-7",
-      "url": "https://e.kakao.com/t/gomyaangi-is-small-7",
-      "badges": [
-        "NEW"
-      ]
-    },
-    {
-      "rank": 6,
-      "title": "꼬질꼬질 김지웅 3",
-      "artist": "푸루무",
-      "thumbnail": "https://item.kakaocdn.net/do/547deac80e49900c15258f7a8c819f26617ea012db208c18f6e83b1a90a7baa7",
-      "slug": "grubby-kim-jiung-3",
-      "url": "https://e.kakao.com/t/grubby-kim-jiung-3",
-      "badges": [
-        "NEW"
-      ]
-    },
-    {
-      "rank": 7,
-      "title": "꼬질꼬질 강웅지 3",
-      "artist": "푸루무",
-      "thumbnail": "https://item.kakaocdn.net/do/75f6d73ea59c2ab22077b45eaf389ac5617ea012db208c18f6e83b1a90a7baa7",
-      "slug": "grubby-kang-ungji-3",
-      "url": "https://e.kakao.com/t/grubby-kang-ungji-3",
-      "badges": [
-        "NEW"
-      ]
-    },
-    {
-      "rank": 8,
-      "title": "잡종 만돌이 2",
-      "artist": "개복치",
-      "thumbnail": "https://item.kakaocdn.net/do/7868aad4fc379b5d526a2c6d3237cd9f617ea012db208c18f6e83b1a90a7baa7",
-      "slug": "mutt-dog-mandol-2",
-      "url": "https://e.kakao.com/t/mutt-dog-mandol-2",
-      "badges": []
-    },
-    {
-      "rank": 9,
-      "title": "싸모님! 그래, 이 맛이야!",
-      "artist": "ⓒhansigan",
-      "thumbnail": "https://item.kakaocdn.net/do/9865d1acdc95901aaa08e45101cafd7f617ea012db208c18f6e83b1a90a7baa7",
-      "slug": "madam-thats-the-taste",
-      "url": "https://e.kakao.com/t/madam-thats-the-taste",
-      "badges": []
-    },
-    {
-      "rank": 10,
-      "title": "회사다니는 나나",
-      "artist": "킨무",
-      "thumbnail": "https://item.kakaocdn.net/do/fcf3dca34c223029a434612f87c5c8ee617ea012db208c18f6e83b1a90a7baa7",
-      "slug": "office-cat-nana",
-      "url": "https://e.kakao.com/t/office-cat-nana",
-      "badges": []
-    },
-    {
-      "rank": 11,
-      "title": "삐뚤빼뚤 엉망 놀자곰 4",
-      "artist": "메밀",
-      "thumbnail": "https://item.kakaocdn.net/do/44d118a457a130948a0563d83c19c795617ea012db208c18f6e83b1a90a7baa7",
-      "slug": "crooked-nolzagom-4",
-      "url": "https://e.kakao.com/t/crooked-nolzagom-4",
-      "badges": []
-    },
-    {
-      "rank": 12,
-      "title": "뚝딱뚝딱 이빨공뇽 5",
-      "artist": "쥐냥",
-      "thumbnail": "https://item.kakaocdn.net/do/0a67f4bc33f0aecc5be49e4f91145074617ea012db208c18f6e83b1a90a7baa7",
-      "slug": "cute-toothy-dinosaur-5",
-      "url": "https://e.kakao.com/t/cute-toothy-dinosaur-5",
-      "badges": []
-    }
-  ],
   "2026-W42": [
     {
       "rank": 1,
@@ -806,6 +682,108 @@
       "thumbnail": "https://item.kakaocdn.net/do/56cff21cc6f1328bd3c6149bcf812a1e617ea012db208c18f6e83b1a90a7baa7",
       "slug": "were-a-lucky-couple-2-mengdol",
       "url": "https://e.kakao.com/t/were-a-lucky-couple-2-mengdol",
+      "badges": []
+    }
+  ],
+  "2026-W49": [
+    {
+      "rank": 1,
+      "title": "고장난 뚝딱감자 3",
+      "artist": "귀댕이",
+      "thumbnail": "https://item.kakaocdn.net/do/31f14c000b8273df3a9caa3111019bb6617ea012db208c18f6e83b1a90a7baa7",
+      "slug": "glitchy-tuktakpotato-3",
+      "url": "https://e.kakao.com/t/glitchy-tuktakpotato-3",
+      "badges": [
+        "NEW"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "빙글빙글 도라펭",
+      "artist": "야르",
+      "thumbnail": "https://item.kakaocdn.net/do/5bff4f08387f15d982bd4ca097fe758f617ea012db208c18f6e83b1a90a7baa7",
+      "slug": "dorapeng-goes-round-and-round",
+      "url": "https://e.kakao.com/t/dorapeng-goes-round-and-round",
+      "badges": [
+        "NEW"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "고된 삼 3",
+      "artist": "그냥이애옹",
+      "thumbnail": "https://item.kakaocdn.net/do/a548fb6b1ffcdbfad72aff81660652ff617ea012db208c18f6e83b1a90a7baa7",
+      "slug": "tired-ginseng-3",
+      "url": "https://e.kakao.com/t/tired-ginseng-3",
+      "badges": [
+        "NEW"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "해피해피 황토강아디 2",
+      "artist": "감순",
+      "thumbnail": "https://item.kakaocdn.net/do/401caa2a126fe156c4b7c13b600bc514617ea012db208c18f6e83b1a90a7baa7",
+      "slug": "happy-happy-scruffy-tan-puppy-2",
+      "url": "https://e.kakao.com/t/happy-happy-scruffy-tan-puppy-2",
+      "badges": [
+        "NEW"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "찌글찌글 아기피키",
+      "artist": "피키",
+      "thumbnail": "https://item.kakaocdn.net/do/db1997d03df7759c7d9540e2dd8cbd7a617ea012db208c18f6e83b1a90a7baa7",
+      "slug": "crinkly-baby-piki",
+      "url": "https://e.kakao.com/t/crinkly-baby-piki",
+      "badges": [
+        "NEW"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "직장인 수달 확대",
+      "artist": "아지",
+      "thumbnail": "https://item.kakaocdn.net/do/68377eecb0b23351477b0c17c6902da7617ea012db208c18f6e83b1a90a7baa7",
+      "slug": "close-up-of-office-otter",
+      "url": "https://e.kakao.com/t/close-up-of-office-otter",
+      "badges": []
+    },
+    {
+      "rank": 7,
+      "title": "꼬물이 똥강아지 커플 3!(누릉이ver)",
+      "artist": "자홍",
+      "thumbnail": "https://item.kakaocdn.net/do/4335506a5d22d1bde8b95a9305cd24fa617ea012db208c18f6e83b1a90a7baa7",
+      "slug": "little-pup-couple-3nooroongi-ver",
+      "url": "https://e.kakao.com/t/little-pup-couple-3nooroongi-ver",
+      "badges": []
+    },
+    {
+      "rank": 8,
+      "title": "꼬물이 똥강아지 커플 3!(아릉이ver)",
+      "artist": "자홍",
+      "thumbnail": "https://item.kakaocdn.net/do/5c34d4553fb635484c4635bafa89fcba617ea012db208c18f6e83b1a90a7baa7",
+      "slug": "little-pup-couple-3aroongi-ver",
+      "url": "https://e.kakao.com/t/little-pup-couple-3aroongi-ver",
+      "badges": []
+    },
+    {
+      "rank": 9,
+      "title": "옹졸입 병아리 4",
+      "artist": "위얼드캣덕",
+      "thumbnail": "https://item.kakaocdn.net/do/d2a10a59317f62a1f4abefae8e8fa83e617ea012db208c18f6e83b1a90a7baa7",
+      "slug": "a-tiny-beaked-chick-4",
+      "url": "https://e.kakao.com/t/a-tiny-beaked-chick-4",
+      "badges": []
+    },
+    {
+      "rank": 10,
+      "title": "얄미운 리액션 루비",
+      "artist": "S_hosol",
+      "thumbnail": "https://item.kakaocdn.net/do/3086d72238e97f401702a9dbd70bcb6b617ea012db208c18f6e83b1a90a7baa7",
+      "slug": "sassy-ruby-reactions",
+      "url": "https://e.kakao.com/t/sassy-ruby-reactions",
       "badges": []
     }
   ]

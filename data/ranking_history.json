@@ -1,156 +1,4 @@
 {
-  "2026-W37": [
-    {
-      "rank": 1,
-      "title": "우다다 우땅이 2",
-      "slug": "dashing-utang-2"
-    },
-    {
-      "rank": 2,
-      "title": "엉뚱이 햄스터",
-      "slug": "fidgety-hamster"
-    },
-    {
-      "rank": 3,
-      "title": "리센느 X 안원잘부 시즌1",
-      "slug": "helloiamwoninicetomeetyou-s1"
-    },
-    {
-      "rank": 4,
-      "title": "우다다 우땅이",
-      "slug": "dashing-utang"
-    },
-    {
-      "rank": 5,
-      "title": "댕댕커플 멍멍데이(리트리버)",
-      "slug": "puppy-couple-doggy-day-retriever"
-    },
-    {
-      "rank": 6,
-      "title": "감자같은개",
-      "slug": "potato-puppy"
-    },
-    {
-      "rank": 7,
-      "title": "잔망루피 오늘은 쉽니다",
-      "slug": "zanmang-loopy-out-of-office-today"
-    },
-    {
-      "rank": 8,
-      "title": "댕댕커플 멍멍데이(몰티즈)",
-      "slug": "puppy-couple-doggy-day-maltese"
-    },
-    {
-      "rank": 9,
-      "title": "햄뿡이랑 뿡뿡댄스",
-      "slug": "butt-dance-with-hamppoong"
-    },
-    {
-      "rank": 10,
-      "title": "듀.. 가나디 7",
-      "slug": "dyu-ganadi-7"
-    },
-    {
-      "rank": 11,
-      "title": "사회생활 오둥이입니다만 3",
-      "slug": "the-duck-is-socially-active-ver-3"
-    },
-    {
-      "rank": 12,
-      "title": "깜자의 꽤 괜찮은 하루",
-      "slug": "ggamjas-pretty-good-day"
-    },
-    {
-      "rank": 13,
-      "title": "먼작귀6탄~먼가작고귀여운녀석~(치이카와)",
-      "slug": "-small-cute-chiikawa-6"
-    },
-    {
-      "rank": 14,
-      "title": "GO라니 11",
-      "slug": "go-deer-11"
-    },
-    {
-      "rank": 15,
-      "title": "아기 망그러진 곰 3",
-      "slug": "baby-broken-bear-3"
-    },
-    {
-      "rank": 16,
-      "title": "세숑이랑 데이트하숑!",
-      "slug": "lets-go-on-a-date-with-sechon"
-    },
-    {
-      "rank": 17,
-      "title": "오늘의 짤 #오케이 짤",
-      "slug": "todays-meme-okay-meme"
-    },
-    {
-      "rank": 18,
-      "title": "먼작귀 스티커 4탄",
-      "slug": "small-cute-chiikawa-stickers-4"
-    },
-    {
-      "rank": 19,
-      "title": "찰랑멤버 다인이공 썰티콘",
-      "slug": "dainigong-the-member-of-challang"
-    },
-    {
-      "rank": 20,
-      "title": "44교시 임티수업",
-      "slug": "44th-period-survival-class"
-    },
-    {
-      "rank": 21,
-      "title": "삐딱선 타고 온 햄스터",
-      "slug": "rogue-hamster"
-    },
-    {
-      "rank": 22,
-      "title": "생각 많은 띵개",
-      "slug": "too-much-thinking-dog-ttingae"
-    },
-    {
-      "rank": 23,
-      "title": "광기 묻은 오리 2",
-      "slug": "crazy-duck2"
-    },
-    {
-      "rank": 24,
-      "title": "동글동글 이렘콘",
-      "slug": "round-and-round-irem"
-    },
-    {
-      "rank": 25,
-      "title": "얼렁뚱땅 찌글째글 꼬마우뇽이",
-      "slug": "haphazardly-wiggly-little-unyong"
-    },
-    {
-      "rank": 26,
-      "title": "먼작귀3탄~먼가작고귀여운녀석~(치이카와)",
-      "slug": "small-cute-chiikawa-3"
-    },
-    {
-      "rank": 27,
-      "title": "귀욤뽀짝 예쁜 말 토린이 11",
-      "slug": "thorin-only-says-pretty-words-11"
-    },
-    {
-      "rank": 28,
-      "title": "안녕하셔요! 와다다곰이에요",
-      "slug": "hello-im-wadadabear_2"
-    },
-    {
-      "rank": 29,
-      "title": "허풍물범 3",
-      "slug": "big-talk-seal-3"
-    },
-    {
-      "rank": 30,
-      "title": "듀.. 가나디",
-      "slug": "dyu-ganadi"
-    }
-  ],
   "2026-W38": [
     {
       "rank": 1,
@@ -1821,6 +1669,158 @@
       "rank": 30,
       "title": "먼작귀 스티커 2탄",
       "slug": "small-cute-chiikawa-stickers-2"
+    }
+  ],
+  "2026-W49": [
+    {
+      "rank": 1,
+      "title": "꼬맹이 손편지",
+      "slug": "tiny-letter"
+    },
+    {
+      "rank": 2,
+      "title": "우다다 우땅이 2",
+      "slug": "dashing-utang-2"
+    },
+    {
+      "rank": 3,
+      "title": "먼작귀7탄~먼가작고귀여운녀석~(치이카와)",
+      "slug": "small-cute-chiikawa-7"
+    },
+    {
+      "rank": 4,
+      "title": "꺅두기 6",
+      "slug": "kkyakdugi-6"
+    },
+    {
+      "rank": 5,
+      "title": "우다다 우땅이",
+      "slug": "dashing-utang"
+    },
+    {
+      "rank": 6,
+      "title": "먼작귀 스티커 4탄",
+      "slug": "small-cute-chiikawa-stickers-4"
+    },
+    {
+      "rank": 7,
+      "title": "뚱띠햄스터",
+      "slug": "quiet-gray-cat"
+    },
+    {
+      "rank": 8,
+      "title": "알다가도 모르겠다뤂",
+      "slug": "in-two-minds-zanmang-loopy"
+    },
+    {
+      "rank": 9,
+      "title": "듀.. 가나디 8",
+      "slug": "dyu-ganadi-8"
+    },
+    {
+      "rank": 10,
+      "title": "먼작귀 스티커 3탄",
+      "slug": "small-cute-chiikawa-stickers-3"
+    },
+    {
+      "rank": 11,
+      "title": "꼬마 엉숭이",
+      "slug": "little-eongsoongi"
+    },
+    {
+      "rank": 12,
+      "title": "먼작귀3탄~먼가작고귀여운녀석~(치이카와)",
+      "slug": "small-cute-chiikawa-3"
+    },
+    {
+      "rank": 13,
+      "title": "말랑뚠뚠 팍스커플 (팍스꺼)",
+      "slug": "soft-squishy-fox-couple-fox"
+    },
+    {
+      "rank": 14,
+      "title": "따뜻한 겨울 옥철이",
+      "slug": "a-warm-winter-with-okcheori"
+    },
+    {
+      "rank": 15,
+      "title": "먼작귀6탄~먼가작고귀여운녀석~(치이카와)",
+      "slug": "-small-cute-chiikawa-6"
+    },
+    {
+      "rank": 16,
+      "title": "춘구마 왔구마",
+      "slug": "choonguma-is-back"
+    },
+    {
+      "rank": 17,
+      "title": "ONE숭이",
+      "slug": "onesoongi"
+    },
+    {
+      "rank": 18,
+      "title": "리센느 X 안원잘부 2",
+      "slug": "helloiamwoninicetomeetyou-2"
+    },
+    {
+      "rank": 19,
+      "title": "먼작귀4탄~먼가작고귀여운녀석~(치이카와)",
+      "slug": "small-cute-chiikawa-4"
+    },
+    {
+      "rank": 20,
+      "title": "말랑뚠뚠 팍스커플 (여부꺼)",
+      "slug": "soft-squishy-fox-couple-yeobu"
+    },
+    {
+      "rank": 21,
+      "title": "먼작귀 스티커 5탄",
+      "slug": "small-cute-chiikawa-stickers-5"
+    },
+    {
+      "rank": 22,
+      "title": "오늘의 짤 #현짤",
+      "slug": "todays-meme-ah"
+    },
+    {
+      "rank": 23,
+      "title": "햄스터 확대 7",
+      "slug": "close-up-of-hamster-7"
+    },
+    {
+      "rank": 24,
+      "title": "사회생활 만렙 오니기리",
+      "slug": "onigiri-a-master-of-office"
+    },
+    {
+      "rank": 25,
+      "title": "먼작귀 스티커",
+      "slug": "small-cute-chiikawa-stickers"
+    },
+    {
+      "rank": 26,
+      "title": "먼작귀5탄~먼가작고귀여운녀석~(치이카와)",
+      "slug": "small-cute-chiikawa-5"
+    },
+    {
+      "rank": 27,
+      "title": "숭진무구 숭진이",
+      "slug": "innocent-monkey-soongjin"
+    },
+    {
+      "rank": 28,
+      "title": "꼬물꼬물 따랑해 토식이 8",
+      "slug": "wiggle-wiggle-tosik-8"
+    },
+    {
+      "rank": 29,
+      "title": "하여튼 누렁이 5",
+      "slug": "noorung-anyway-5"
+    },
+    {
+      "rank": 30,
+      "title": "좋았스! 일냥이",
+      "slug": "good-job-shigoto-neko"
     }
   ]
 }
